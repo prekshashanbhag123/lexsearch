@@ -1,0 +1,31 @@
+CONTRACT FOR SERVICES
+
+Agreement entered into on 1 January 2024 between Alpha Corp (hereinafter "Client") and Beta Solutions GmbH (hereinafter "Contractor").
+
+1. SCOPE OF SERVICES
+
+The Contractor agrees to provide software development services as described in Schedule A. The Contractor shall deliver all milestones set out in Schedule B by the agreed deadlines. Any changes to the scope must be agreed in writing by both parties.
+
+2. COMPENSATION
+
+The Client agrees to pay the Contractor a monthly retainer of CHF 8,000, payable on the first business day of each calendar month. Expenses pre-approved in writing by the Client will be reimbursed within 30 days of submission of a valid invoice.
+
+3. INTELLECTUAL PROPERTY
+
+All work product, code, documentation, and deliverables created by the Contractor under this Agreement shall be the exclusive property of the Client upon full payment. The Contractor waives all moral rights to such work product to the fullest extent permitted by applicable law.
+
+4. CONFIDENTIALITY
+
+The Contractor agrees to keep confidential all proprietary information, trade secrets, and business data disclosed by the Client. This obligation survives termination of this Agreement for a period of five (5) years.
+
+5. TERM AND TERMINATION
+
+This Agreement commences on 1 January 2024 and continues for twelve (12) months unless terminated earlier. Either party may terminate this Agreement with thirty (30) days' written notice. The Client may terminate immediately for material breach that remains uncured after ten (10) days' written notice.
+
+6. LIABILITY
+
+The Contractor's aggregate liability under this Agreement shall not exceed the total fees paid in the three (3) months preceding the event giving rise to the claim. Neither party shall be liable for indirect, incidental, or consequential damages.
+
+7. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of Switzerland. Any disputes shall be resolved by the courts of Zurich, Switzerland.
